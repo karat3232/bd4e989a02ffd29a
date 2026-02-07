@@ -1,0 +1,9 @@
+Video URL:
+https://karat3232.github.io/player/?list=https://raw.githubusercontent.com/karat3232/bd4e989a02ffd29a/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://karat3232.github.io/player/?list=https://raw.githubusercontent.com/karat3232/bd4e989a02ffd29a/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/161e114db74b9dacdfbfceed8b80c553.ass
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/1e2996c3df07313799e260c0da1bfcaf.ass
